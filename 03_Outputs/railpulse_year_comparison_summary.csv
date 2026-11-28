@@ -1,0 +1,3 @@
+,total_records,valid_arrival_observations,valid_departure_observations,valid_arrival_pct,valid_departure_pct,mean_arrival_delay_min,median_arrival_delay_min,mean_departure_delay_min,median_departure_delay_min,arrival_late_15_pct,arrival_late_30_pct,departure_late_15_pct,departure_late_30_pct
+2024,30053,22750,22029,75.7,73.3,88.85,37.0,86.45,36.0,75.55,55.79,75.85,55.69
+2025,30000,23364,22931,77.88,76.44,58.78,26.0,57.13,26.0,70.17,44.65,71.83,45.38
