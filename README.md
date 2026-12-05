@@ -1,4 +1,4 @@
-# RailPulse — Indian Railways Delay & Performance Analytics (2024 vs 2025)
+# RailPulse — Indian Railways Delay & Performance Analytics (2024 vs 2025) End to End Project
 
 **RailPulse** is an end-to-end Python and Power BI analytics project evaluating **60,053 stop-level train records** across **15 Indian Railways services** (`12` named trains) between **2024 and 2025**. Instead of stopping at headline averages, the project audits data completeness, isolates station and distance-band bottlenecks, tracks stop-to-stop delay propagation, and ranks services by operational priority.
 
